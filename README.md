@@ -1,8 +1,8 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:02-11-2026
 
 ## AIM:
-To create a 3D model from given orthographic projection.
+TO sketch the given drawing with dimensions using fusion 360 tool.
 
 ## REQUIREMENTS:
 1. Autodesk fusion 360
@@ -11,36 +11,44 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1.First, open Autodesk Fusion 360 and create a new design. Select Create Sketch from the toolbar and choose the front plane (XZ plane).                              <img width="742" height="467" alt="image" src="https://github.com/user-attachments/assets/b37b4fc1-e266-43b7-8418-5c810e65e7a1" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+2.Create a new design in Autodesk Fusion 360 and select the XY plane.                                                                                                <img width="255" height="175" alt="image" src="https://github.com/user-attachments/assets/518873c8-a859-47a0-addc-1b8255bd2be5" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3.Draw the outer profile of the component using the Line and Arc tools.
+4.Create the rounded end using an arc with a radius of 16 mm.
+5.Draw the inner U-shaped slot using the Line tool, maintaining the given 11 mm and 18 mm dimensions.                                                                <img width="750" height="442" alt="image" src="https://github.com/user-attachments/assets/2a5504e6-9a2d-49b5-8d0e-7b2b23f181b7" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+6.Finish the sketch and extrude the main profile to a width of 40 mm.
+7.Select the rounded fork faces and create a sketch for the circular holes.                                                                                          <img width="593" height="486" alt="image" src="https://github.com/user-attachments/assets/6ef68057-a668-4d7f-84d7-dc7cec7fdebc" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+8.Draw the holes with a diameter of 16 mm using the Circle tool.
+9.Use Extrude Cut to create the holes through the fork arms.                                                                                                          <img width="598" height="506" alt="image" src="https://github.com/user-attachments/assets/455b3254-3b88-4985-a009-850d01081184" />
+     
+10.Select the opposite rectangular face and create a new sketch.
+11.Draw a circle of diameter 18 mm at the centre of the face.                                                                                                         <img width="602" height="370" alt="image" src="https://github.com/user-attachments/assets/f6aa1d60-4865-4cd4-bec9-1bb00cec327a" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+12.Finish the sketch and use Extrude to create the cylindrical shaft.
+13.Adjust the extrusion distance to match the given drawing.
+14.Check the completed model and make sure all the features are properly joined. We have used the  fillet option                                                     <img width="547" height="476" alt="image" src="https://github.com/user-attachments/assets/b2fc42de-cdef-4928-b763-fb9c3e477b91" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+15.Open Drawing → From Design and select the required sheet orientation.                                                                                             <img width="430" height="470" alt="image" src="https://github.com/user-attachments/assets/4d4b208c-e973-42fb-8a5a-6d91690a0960" />
+<img width="536" height="450" alt="image" src="https://github.com/user-attachments/assets/1d3263ea-f063-4b69-a515-21d8ba1c77e1" />
+16.Place the front, top, right-side and isometric views. Add the dimensions and save the drawing.
+<img width="170" height="457" alt="image" src="https://github.com/user-attachments/assets/1196e81c-b2e8-4fce-bd7d-497e1da20fde" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+### INPUT:
+<img width="591" height="375" alt="image" src="https://github.com/user-attachments/assets/ff79caeb-dced-403e-89c0-6b28676d343d" />
 
-7.	Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+### SKETCH:
+<img width="902" height="505" alt="image" src="https://github.com/user-attachments/assets/b1e3f154-a7d5-4dff-8393-2ebdac20cd3c" />
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
+### OUTPUT:
+<img width="892" height="497" alt="image" src="https://github.com/user-attachments/assets/8d01dd0f-9fd6-47a3-b1a8-92664fc554dc" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+### DRAWING SHEET:
+<img width="702" height="497" alt="image" src="https://github.com/user-attachments/assets/7895c5b9-4ca0-4ff6-bbf0-9063dbc9a7a7" />
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
-
-## OUTPUT:
-
-## RESULT:
-Thus, 3D model is created from orthographic projection.
+### RESULT:
+Hence, the given 2D sketch was created with the specified dimensions and its drawing was prepared using the Fusion 360 software.
